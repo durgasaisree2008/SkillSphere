@@ -1,0 +1,117 @@
+/* Four themes. Every colour in the app comes from these variables. */
+:root,
+[data-theme='galaxy'] {
+  --bg: #080d27;
+  --glow-1: rgba(124, 92, 255, 0.38);
+  --glow-2: rgba(56, 120, 255, 0.28);
+  --surface: rgba(17, 24, 62, 0.78);
+  --border: rgba(190, 180, 255, 0.2);
+  --text: #eef0ff;
+  --muted: #aab1dc;
+  --card: #e8e2fb;
+  --card-text: #201c45;
+  --card-muted: #5a5683;
+  --card-border: rgba(255, 255, 255, 0.55);
+  --input-bg: #f7f4ff;
+  --primary: #b9a4ff;
+  --primary-2: #8fb4ff;
+  --primary-text: #1b1540;
+  --link: #5b3fd1;
+  --accent: #ffc9a3;
+  --danger: #c93a62;
+  --p-lavender: #ddd3fa;
+  --p-peach: #ffd9bf;
+  --p-sage: #cfddb7;
+  --p-blue: #bfdaff;
+  --p-pink: #fbcfe3;
+  --star: #ffffff;
+  --star-opacity: 0.9;
+  --shadow: 0 10px 30px rgba(3, 5, 25, 0.45);
+}
+
+[data-theme='lavender'] {
+  --bg: #f1ecff;
+  --glow-1: rgba(167, 139, 250, 0.45);
+  --glow-2: rgba(244, 184, 230, 0.45);
+  --surface: rgba(255, 255, 255, 0.72);
+  --border: rgba(110, 80, 200, 0.2);
+  --text: #2a2250;
+  --muted: #5f5792;
+  --card: #fbf9ff;
+  --card-text: #2a2250;
+  --card-muted: #5f5792;
+  --card-border: rgba(139, 108, 240, 0.22);
+  --input-bg: #ffffff;
+  --primary: #8b6cf0;
+  --primary-2: #b77ee6;
+  --primary-text: #ffffff;
+  --link: #6a47d6;
+  --accent: #f4b8e6;
+  --danger: #bf2f5c;
+  --p-lavender: #e4daff;
+  --p-peach: #ffe1cf;
+  --p-sage: #dbe8c8;
+  --p-blue: #cfe3ff;
+  --p-pink: #fbd6ea;
+  --star: #8b6cf0;
+  --star-opacity: 0.35;
+  --shadow: 0 10px 28px rgba(110, 80, 200, 0.16);
+}
+
+[data-theme='peach'] {
+  --bg: #fff1e6;
+  --glow-1: rgba(255, 183, 140, 0.55);
+  --glow-2: rgba(255, 207, 224, 0.5);
+  --surface: rgba(255, 252, 248, 0.76);
+  --border: rgba(200, 110, 60, 0.22);
+  --text: #4a2a1b;
+  --muted: #86563f;
+  --card: #fffaf5;
+  --card-text: #4a2a1b;
+  --card-muted: #7d4f39;
+  --card-border: rgba(233, 120, 74, 0.25);
+  --input-bg: #ffffff;
+  --primary: #d9622f;
+  --primary-2: #ee8f5f;
+  --primary-text: #ffffff;
+  --link: #b8481b;
+  --accent: #ffc9a3;
+  --danger: #b92c4f;
+  --p-lavender: #eadcff;
+  --p-peach: #ffd8bd;
+  --p-sage: #dfe8c6;
+  --p-blue: #cde2fb;
+  --p-pink: #ffd3df;
+  --star: #e9784a;
+  --star-opacity: 0.3;
+  --shadow: 0 10px 28px rgba(200, 110, 60, 0.18);
+}
+
+[data-theme='sage'] {
+  --bg: #eaf0de;
+  --glow-1: rgba(160, 190, 120, 0.5);
+  --glow-2: rgba(180, 215, 245, 0.5);
+  --surface: rgba(250, 252, 245, 0.78);
+  --border: rgba(90, 120, 60, 0.24);
+  --text: #26331a;
+  --muted: #566a43;
+  --card: #f9fbf3;
+  --card-text: #26331a;
+  --card-muted: #566a43;
+  --card-border: rgba(111, 143, 78, 0.28);
+  --input-bg: #ffffff;
+  --primary: #5b7d3d;
+  --primary-2: #7f9f5c;
+  --primary-text: #ffffff;
+  --link: #47642b;
+  --accent: #bfdaff;
+  --danger: #b0304f;
+  --p-lavender: #e3dcf7;
+  --p-peach: #fbdcc2;
+  --p-sage: #d3e3b8;
+  --p-blue: #cde3f7;
+  --p-pink: #f8d5e2;
+  --star: #5b7d3d;
+  --star-opacity: 0.3;
+  --shadow: 0 10px 28px rgba(90, 120, 60, 0.18);
+}
